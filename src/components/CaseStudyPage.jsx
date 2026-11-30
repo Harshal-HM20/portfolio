@@ -22,6 +22,13 @@ const Page = styled.div`
   overflow: hidden;
   padding: 7.5rem 1.2rem calc(7rem + var(--safe-bottom));
   font-family: "Karla", sans-serif;
+
+  @media (max-width: 599px) {
+    > div[aria-hidden="true"],
+    > button {
+      position: absolute;
+    }
+  }
 `;
 
 const Column = styled.article`

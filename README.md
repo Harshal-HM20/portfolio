@@ -220,8 +220,8 @@ Configure the production website URL using `VITE_SITE_URL` in `.env.production`.
 I'm always interested in connecting with developers, exploring new technologies, and discovering opportunities to grow professionally.
 
 - **GitHub:** [Harshal-HM20](https://github.com/Harshal-HM20)
-- **LinkedIn:** Add your LinkedIn profile URL.
-- **Email:** Add your professional email address.
+- **LinkedIn:** [Harshal Mohadikar](https://www.linkedin.com/in/harshal-mohadikar/)
+- **Email:** harshalmohadikar2002@gmail.com
 
 ## 🎯 Career Objective
 

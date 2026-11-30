@@ -1,4 +1,4 @@
-import{D as e,T as t,b as n,h as r}from"./index-BUZiNShf.js";e();var i=r(),a=n.button`
+import{D as e,T as t,b as n,h as r}from"./index-DcEN9HSw.js";e();var i=r(),a=n.button`
 position: fixed;
 top: calc(2rem + var(--safe-top));
 right: calc(1rem + 2vw + var(--safe-right));

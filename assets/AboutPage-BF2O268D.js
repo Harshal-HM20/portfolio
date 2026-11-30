@@ -1,4 +1,4 @@
-import{D as e,O as t,a as n,b as r,g as i,h as a,m as o,n as s,o as c,s as l,v as u,y as d}from"./index-BUZiNShf.js";import{t as f}from"./BackButton-BeBb-nCl.js";import{t as p}from"./ParticleComponent-D2otvltv.js";import{t as m}from"./BigTitlte-Clf69-UT.js";var h=t(e(),1),g=new URL(`spaceman-BQJg60RI.png`,import.meta.url).href,_=a(),v=r.section`
+import{D as e,O as t,a as n,b as r,g as i,h as a,m as o,n as s,o as c,s as l,v as u,y as d}from"./index-DcEN9HSw.js";import{t as f}from"./BackButton-Cu7QNup1.js";import{t as p}from"./ParticleComponent-B5RIoCCz.js";import{t as m}from"./BigTitlte-BVJcbVRF.js";var h=t(e(),1),g=new URL(`spaceman-BQJg60RI.png`,import.meta.url).href,_=a(),v=r.section`
   position: relative;
   z-index: 3;
   margin-top: 1.4rem;

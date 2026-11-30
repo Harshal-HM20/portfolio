@@ -1,4 +1,4 @@
-import{D as e,_ as t,a as n,b as r,h as i,l as a,m as o,s,u as c,v as l}from"./index-BUZiNShf.js";import{t as u}from"./BackButton-BeBb-nCl.js";import{t as d}from"./ParticleComponent-D2otvltv.js";import{t as f}from"./BigTitlte-Clf69-UT.js";e();var p=i(),m=r.div`
+import{D as e,_ as t,a as n,b as r,h as i,l as a,m as o,s,u as c,v as l}from"./index-DcEN9HSw.js";import{t as u}from"./BackButton-Cu7QNup1.js";import{t as d}from"./ParticleComponent-B5RIoCCz.js";import{t as f}from"./BigTitlte-BVJcbVRF.js";e();var p=i(),m=r.div`
 background:
   radial-gradient(circle at 10% 15%, rgba(255,122,26,0.28), transparent 38%),
   radial-gradient(circle at 90% 85%, rgba(123,77,255,0.25), transparent 42%),

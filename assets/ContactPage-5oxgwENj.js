@@ -1,4 +1,4 @@
-import{D as e,O as t,a as n,b as r,g as i,h as a,m as o,o as s,s as c,v as l}from"./index-DcEN9HSw.js";import{t as u}from"./BackButton-Cu7QNup1.js";import{t as d}from"./ParticleComponent-B5RIoCCz.js";import{t as f}from"./BigTitlte-BVJcbVRF.js";var p=t(e(),1),m=a(),h=`moedojpg`,g=r.div`
+import{D as e,O as t,a as n,b as r,g as i,h as a,m as o,o as s,s as c,v as l}from"./index-CXu2zjob.js";import{t as u}from"./BackButton-oMPMJMzT.js";import{t as d}from"./ParticleComponent-DkQe3pL0.js";import{t as f}from"./BigTitlte-BqNz-0FI.js";var p=t(e(),1),m=a(),h=`moedojpg`,g=r.div`
   background:
     radial-gradient(circle at 12% 18%, rgba(123, 77, 255, 0.35), transparent 40%),
     radial-gradient(circle at 88% 85%, rgba(255, 122, 26, 0.22), transparent 42%),

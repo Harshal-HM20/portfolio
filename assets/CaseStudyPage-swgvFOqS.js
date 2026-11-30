@@ -1,4 +1,4 @@
-import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s as u,v as d,w as f}from"./index-DcEN9HSw.js";import{t as p}from"./BackButton-Cu7QNup1.js";import{t as m}from"./ParticleComponent-B5RIoCCz.js";var h=n(e(),1),g=o(),_=({x:e,y:t,w:n=190,h:r=74,title:i,sub:a,c:o})=>(0,g.jsxs)(`g`,{children:[(0,g.jsx)(`rect`,{x:e,y:t,width:n,height:r,rx:`14`,fill:`#fff`,stroke:o,strokeWidth:`3`}),(0,g.jsx)(`text`,{x:e+n/2,y:t+33,textAnchor:`middle`,fontFamily:`Karla, sans-serif`,fontWeight:`800`,fontSize:`19`,fill:`#1A1033`,children:i}),(0,g.jsx)(`text`,{x:e+n/2,y:t+56,textAnchor:`middle`,fontFamily:`Ubuntu Mono, monospace`,fontSize:`13`,fill:`#4a4560`,children:a})]}),v=({x1:e,x2:t,y:n,label:r})=>(0,g.jsxs)(`g`,{children:[(0,g.jsx)(`line`,{x1:e,y1:n,x2:t-8,y2:n,stroke:`#7B4DFF`,strokeWidth:`3`,strokeLinecap:`round`}),(0,g.jsx)(`path`,{d:`M${t-14} ${n-7} L${t} ${n} L${t-14} ${n+7}`,fill:`none`,stroke:`#7B4DFF`,strokeWidth:`3`,strokeLinecap:`round`,strokeLinejoin:`round`}),(0,g.jsx)(`text`,{x:(e+t)/2,y:n-12,textAnchor:`middle`,fontFamily:`Ubuntu Mono, monospace`,fontSize:`12`,fill:`#cfc8f0`,children:r})]});function y(){return(0,g.jsxs)(`svg`,{viewBox:`0 0 760 150`,role:`img`,"aria-label":`Architecture: the React front end sends requests to the Node.js and Express.js API, which reads and writes the database.`,style:{width:`100%`,height:`auto`,display:`block`},children:[(0,g.jsx)(_,{x:10,y:38,title:`React front end`,sub:`sales workflows UI`,c:`#FF7A1A`}),(0,g.jsx)(v,{x1:200,x2:285,y:75,label:`requests`}),(0,g.jsx)(_,{x:285,y:38,title:`Express.js API`,sub:`Node.js back end`,c:`#7B4DFF`}),(0,g.jsx)(v,{x1:475,x2:560,y:75,label:`queries`}),(0,g.jsx)(_,{x:560,y:38,w:190,title:`Database`,sub:`private`,c:`#1FD1B0`})]})}var b=i.div`
+import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s as u,v as d,w as f}from"./index-CXu2zjob.js";import{t as p}from"./BackButton-oMPMJMzT.js";import{t as m}from"./ParticleComponent-DkQe3pL0.js";var h=n(e(),1),g=o(),_=({x:e,y:t,w:n=190,h:r=74,title:i,sub:a,c:o})=>(0,g.jsxs)(`g`,{children:[(0,g.jsx)(`rect`,{x:e,y:t,width:n,height:r,rx:`14`,fill:`#fff`,stroke:o,strokeWidth:`3`}),(0,g.jsx)(`text`,{x:e+n/2,y:t+33,textAnchor:`middle`,fontFamily:`Karla, sans-serif`,fontWeight:`800`,fontSize:`19`,fill:`#1A1033`,children:i}),(0,g.jsx)(`text`,{x:e+n/2,y:t+56,textAnchor:`middle`,fontFamily:`Ubuntu Mono, monospace`,fontSize:`13`,fill:`#4a4560`,children:a})]}),v=({x1:e,x2:t,y:n,label:r})=>(0,g.jsxs)(`g`,{children:[(0,g.jsx)(`line`,{x1:e,y1:n,x2:t-8,y2:n,stroke:`#7B4DFF`,strokeWidth:`3`,strokeLinecap:`round`}),(0,g.jsx)(`path`,{d:`M${t-14} ${n-7} L${t} ${n} L${t-14} ${n+7}`,fill:`none`,stroke:`#7B4DFF`,strokeWidth:`3`,strokeLinecap:`round`,strokeLinejoin:`round`}),(0,g.jsx)(`text`,{x:(e+t)/2,y:n-12,textAnchor:`middle`,fontFamily:`Ubuntu Mono, monospace`,fontSize:`12`,fill:`#cfc8f0`,children:r})]});function y(){return(0,g.jsxs)(`svg`,{viewBox:`0 0 760 150`,role:`img`,"aria-label":`Architecture: the React front end sends requests to the Node.js and Express.js API, which reads and writes the database.`,style:{width:`100%`,height:`auto`,display:`block`},children:[(0,g.jsx)(_,{x:10,y:38,title:`React front end`,sub:`sales workflows UI`,c:`#FF7A1A`}),(0,g.jsx)(v,{x1:200,x2:285,y:75,label:`requests`}),(0,g.jsx)(_,{x:285,y:38,title:`Express.js API`,sub:`Node.js back end`,c:`#7B4DFF`}),(0,g.jsx)(v,{x1:475,x2:560,y:75,label:`queries`}),(0,g.jsx)(_,{x:560,y:38,w:190,title:`Database`,sub:`private`,c:`#1FD1B0`})]})}var b=i.div`
   background:
     radial-gradient(circle at 12% 10%, rgba(123, 77, 255, 0.35), transparent 38%),
     radial-gradient(circle at 90% 60%, rgba(255, 122, 26, 0.2), transparent 40%),
@@ -10,6 +10,13 @@ import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s a
   overflow: hidden;
   padding: 7.5rem 1.2rem calc(7rem + var(--safe-bottom));
   font-family: "Karla", sans-serif;
+
+  @media (max-width: 599px) {
+    > div[aria-hidden="true"],
+    > button {
+      position: absolute;
+    }
+  }
 `,x=i.article`
   position: relative;
   z-index: 3;
@@ -73,8 +80,9 @@ import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s a
   }
 `,D=i.div`
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.2rem;
+  min-width: 0;
 
   @media (max-width: 899px) {
     grid-template-columns: 1fr;
@@ -85,6 +93,7 @@ import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s a
   background: rgba(11, 8, 32, 0.6);
   padding: 1.2rem 1.4rem;
   box-sizing: border-box;
+  min-width: 0;
   ${e=>e.wide?`grid-column: 1 / -1;`:``}
 
   h2 {
@@ -149,6 +158,8 @@ import{D as e,E as t,O as n,S as r,b as i,g as a,h as o,m as s,n as c,r as l,s a
   font-size: 0.85rem;
   line-height: 1.5;
   overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
   tab-size: 2;
 `,M=i.p`
   margin-top: 0.8rem;

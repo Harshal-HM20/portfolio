@@ -1,4 +1,4 @@
-import{C as e,D as t,O as n,a as r,b as i,d as a,g as o,h as s,i as c,m as l,n as u,p as d,s as f,v as p,x as m}from"./index-DcEN9HSw.js";import{t as h}from"./BackButton-Cu7QNup1.js";import{t as g}from"./BigTitlte-BVJcbVRF.js";var _=n(t(),1),v=s(),y=[`#FF7A1A`,`#7B4DFF`,`#1FD1B0`,`#FF4D8D`],b=[`#1A1033`,`#FFFFFF`,`#1A1033`,`#1A1033`],x=[`#B04304`,`#6A3DE8`,`#08705E`,`#B81C5C`],S=i(m.li)`
+import{C as e,D as t,O as n,a as r,b as i,d as a,g as o,h as s,i as c,m as l,n as u,p as d,s as f,v as p,x as m}from"./index-CXu2zjob.js";import{t as h}from"./BackButton-oMPMJMzT.js";import{t as g}from"./BigTitlte-BqNz-0FI.js";var _=n(t(),1),v=s(),y=[`#FF7A1A`,`#7B4DFF`,`#1FD1B0`,`#FF4D8D`],b=[`#1A1033`,`#FFFFFF`,`#1A1033`,`#1A1033`],x=[`#B04304`,`#6A3DE8`,`#08705E`,`#B81C5C`],S=i(m.li)`
 width: 16rem;
 background-color: ${e=>e.theme.text};
 color:${e=>e.theme.body};

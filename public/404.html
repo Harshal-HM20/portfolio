@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var location = window.location;
+        var segments = location.pathname.split("/");
+        var repo = segments[1];
+        var baseSegmentCount = location.hostname.endsWith("github.io") ? 1 : 0;
+        var basePath = baseSegmentCount ? "/" + repo : "";
+        var routePath = baseSegmentCount
+          ? segments.slice(2).join("/")
+          : segments.slice(1).join("/");
+        var redirect = location.protocol + "//" + location.host + basePath +
+          "/?/" + routePath.replace(/&/g, "~and~") +
+          (location.search ? "&" + location.search.slice(1).replace(/&/g, "~and~") : "") +
+          location.hash;
+        location.replace(redirect);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

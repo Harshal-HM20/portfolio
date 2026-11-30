@@ -35,7 +35,7 @@ Built using **React and Vite**, the portfolio features an interactive animated a
 | Build Tool          | Vite                      |
 | Programming         | JavaScript (ES6+)         |
 | Styling             | CSS3                      |
-| Routing             | React Router (HashRouter) |
+| Routing             | React Router (BrowserRouter) |
 | Contact Integration | Formspree                 |
 | Deployment          | GitHub Pages              |
 | Version Control     | Git & GitHub              |

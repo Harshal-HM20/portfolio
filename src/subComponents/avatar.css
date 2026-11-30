@@ -1,0 +1,91 @@
+.avatar {
+  --nx: 0; --ny: 0;
+  position: absolute; bottom: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 100%; aspect-ratio: 377 / 318;
+}
+
+/* colourful sun disc behind the character */
+.av-halo {
+  position: absolute; left: 21%; top: 2%; width: 58%; aspect-ratio: 1; border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .55), transparent 42%),
+    linear-gradient(145deg, #FFC83D 0%, #FF7A1A 48%, #7B4DFF 100%);
+  box-shadow: 0 0 0 10px rgba(255, 122, 26, .16), 0 0 60px rgba(123, 77, 255, .35);
+  animation: av-pulse 6s ease-in-out infinite;
+}
+@keyframes av-pulse { 50% { transform: scale(1.05); box-shadow: 0 0 0 16px rgba(255, 122, 26, .1), 0 0 80px rgba(123, 77, 255, .45); } }
+
+.avatar-hit {
+  position: absolute; inset: 0; padding: 0; margin: 0; border: 0; background: none; cursor: pointer;
+}
+.av-bob { position: absolute; inset: 0; animation: av-bob 5s ease-in-out infinite; transition: opacity .45s ease; }
+.av-bob.is-hidden { opacity: 0; }
+@keyframes av-bob { 50% { transform: translateY(-5px) scale(1.012); } }
+
+.av-rig {
+  position: absolute; inset: 0;
+  transform-origin: 50% 92%;
+  transform: perspective(900px)
+    rotateY(calc(var(--nx) * 10deg))
+    rotateX(calc(var(--ny) * -5deg))
+    translateX(calc(var(--nx) * 5px));
+  transition: transform .22s ease-out;
+}
+.av-img, .av-overlay { position: absolute; inset: 0; width: 100%; height: 100%; user-select: none; }
+.av-overlay { overflow: visible; }
+
+.av-pupil { transform: translate(calc(var(--nx) * 2.3px), calc(var(--ny) * 1.5px)); transition: transform .12s ease-out; }
+
+.av-lid { transform-box: fill-box; transform-origin: 50% 0; transform: scaleY(0); animation: av-blink 5.2s infinite; }
+.av-closed { opacity: 0; animation: av-closed 5.2s infinite; }
+@keyframes av-blink { 0%, 92%, 100% { transform: scaleY(0); } 95% { transform: scaleY(1); } }
+@keyframes av-closed { 0%, 93%, 100% { opacity: 0; } 95% { opacity: 1; } }
+
+.av-glint { animation: av-glint 6.5s ease-in-out infinite; transform: translateX(-4px) skewX(-18deg); }
+.av-glint-r { animation-delay: .18s; }
+@keyframes av-glint { 0%, 68% { transform: translateX(-4px) skewX(-18deg); } 90%, 100% { transform: translateX(52px) skewX(-18deg); } }
+
+.av-mouth { opacity: 0; transform-box: fill-box; transform-origin: 50% 25%; }
+.av-mouth.is-talking { opacity: 1; animation: av-talk .26s ease-in-out infinite alternate; }
+@keyframes av-talk { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
+
+.av-photo {
+  position: absolute; left: 24%; top: 4%; width: 52%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+  border: 4px solid #FF7A1A; box-shadow: 0 0 0 8px rgba(123, 77, 255, .35);
+  opacity: 0; transition: opacity .45s ease; pointer-events: none;
+}
+.av-photo.is-shown { opacity: 1; }
+
+.av-bubble {
+  position: absolute; top: 0; left: -2%; max-width: 62%; margin: 0; z-index: 3;
+  background: linear-gradient(135deg, #FFC83D, #FF7A1A); color: #1A1033; border-radius: 16px 16px 16px 4px;
+  padding: .5rem .85rem; font-family: 'Ubuntu Mono', monospace; font-weight: 700; font-size: .95rem; line-height: 1.25;
+  box-shadow: 0 8px 20px rgba(123, 77, 255, .35);
+  opacity: 0; transform: scale(.85) translateY(6px); transform-origin: bottom left;
+  transition: opacity .2s ease, transform .25s cubic-bezier(.3, 1.5, .5, 1); pointer-events: none;
+}
+.av-bubble.is-open { opacity: 1; transform: none; }
+
+.av-toggle {
+  position: absolute; left: 50%; bottom: -2.2rem; transform: translateX(-50%); white-space: nowrap; z-index: 3;
+  background: none; border: 0; cursor: pointer; color: #5B34D6;
+  font-family: 'Ubuntu Mono', monospace; font-size: .9rem; text-decoration: underline; text-underline-offset: 4px;
+  text-decoration-color: #FF7A1A;
+}
+.av-toggle:hover { color: #FF7A1A; }
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar *, .avatar *::before { animation: none !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 599px) {
+  .avatar { width: 118%; }
+  .av-bubble { font-size: .8rem; left: 0; }
+}
+/* phones and short landscape screens: the toggle sits on the blazer instead of below the frame */
+@media (max-width: 599px), (max-height: 560px) {
+  .av-toggle {
+    left: 50%; bottom: .5rem; transform: translateX(-50%); font-size: .7rem; text-decoration: none;
+    color: #fff; background: rgba(11, 8, 32, .6); padding: 2px 10px; border-radius: 999px;
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "fullScreen": {
+    "enable": true,
+    "zIndex": 0
+  },
+  "particles": {
+    "number": {
+      "value": 100,
+      "density": {
+        "enable": true,
+        "area": 800
+      }
+    },
+    "color": {
+      "value": [
+        "#fcf6f4",
+        "#FFC83D",
+        "#1FD1B0",
+        "#FF7A1A",
+        "#9B7BFF"
+      ]
+    },
+    "shape": {
+      "type": "circle"
+    },
+    "opacity": {
+      "value": {
+        "min": 0.1,
+        "max": 1
+      },
+      "animation": {
+        "enable": true,
+        "speed": 1,
+        "minimumValue": 0,
+        "sync": false
+      }
+    },
+    "size": {
+      "value": {
+        "min": 0.4,
+        "max": 3
+      },
+      "animation": {
+        "enable": true,
+        "speed": 3,
+        "minimumValue": 0.4,
+        "sync": false
+      }
+    },
+    "links": {
+      "enable": false
+    },
+    "move": {
+      "enable": true,
+      "speed": 3,
+      "direction": "none",
+      "random": true,
+      "straight": false,
+      "outModes": {
+        "default": "out"
+      }
+    }
+  },
+  "interactivity": {
+    "detectsOn": "canvas",
+    "events": {
+      "onClick": {
+        "enable": true,
+        "mode": "repulse"
+      },
+      "resize": true
+    },
+    "modes": {
+      "repulse": {
+        "distance": 400,
+        "duration": 0.4
+      }
+    }
+  },
+  "detectRetina": true
+}

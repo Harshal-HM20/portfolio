@@ -1,7 +1,7 @@
 # Harshal Mohadikar — Portfolio (Vite + React)
 
-Your original portfolio UI (yin-yang home, split black/cream intro, particles,
-astronaut, Work cards, sound bar) rebuilt on Vite with your CV content.
+Personal developer portfolio showcasing my skills, projects, professional
+experience, and journey as a Software Developer. Built with Vite and React.
 
 ## Run
 ```bash

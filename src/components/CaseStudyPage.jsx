@@ -99,8 +99,9 @@ const Shot = styled.figure`
 
 const Grid = styled.div`
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.2rem;
+  min-width: 0;
 
   @media (max-width: 899px) {
     grid-template-columns: 1fr;
@@ -113,6 +114,7 @@ const Card = styled.section`
   background: rgba(11, 8, 32, 0.6);
   padding: 1.2rem 1.4rem;
   box-sizing: border-box;
+  min-width: 0;
   ${(props) => (props.wide ? "grid-column: 1 / -1;" : "")}
 
   h2 {
@@ -183,6 +185,8 @@ const Code = styled.pre`
   font-size: 0.85rem;
   line-height: 1.5;
   overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
   tab-size: 2;
 `;
 

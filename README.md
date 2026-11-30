@@ -1,58 +1,197 @@
-# Harshal Mohadikar — Portfolio (Vite + React)
+# Harshal Mohadikar | Personal Developer Portfolio
 
-Personal developer portfolio showcasing my skills, projects, professional
-experience, and journey as a Software Developer. Built with Vite and React.
+Welcome to my personal developer portfolio! 👋
 
-## Run
-```bash
-npm install
-npm run dev       # http://localhost:5173
-npm run build     # production build in dist/
-npm run deploy    # publish dist/ to the gh-pages branch (GitHub Pages)
+I'm **Harshal Mohadikar**, a Junior Software Developer passionate about building modern, responsive, and user-friendly web applications.
+
+This portfolio showcases my technical skills, professional experience, education, projects, and continuous learning journey in software development.
+
+Built using **React and Vite**, the portfolio features an interactive animated avatar, responsive layouts, project case studies, and a contact form.
+
+## 🌐 Portfolio Website
+
+**Live Portfolio:** Add your deployed GitHub Pages URL here.
+
+## 🚀 Features
+
+- **Modern UI/UX:** Clean, interactive, and visually engaging interface.
+- **Responsive Design:** Optimized for mobile phones, tablets, laptops, and desktops.
+- **Animated Avatar:** Interactive vector-based avatar with blinking eyes, glasses effects, head movements, and talking animations.
+- **About Me:** Introduction, professional background, and development interests.
+- **Technical Skills:** Overview of programming languages, frameworks, and development tools.
+- **Work & Projects:** Project showcase with screenshots, descriptions, and individual case studies.
+- **Professional Experience:** Work experience and educational background.
+- **Contact Form:** Integrated with Formspree for receiving messages.
+- **Social Links:** Quick access to professional profiles.
+- **SEO Optimization:** Canonical URLs, Open Graph metadata, Twitter cards, and structured data.
+- **Performance Optimization:** Lazy-loaded pages, optimized assets, and reduced-motion support.
+- **Dark & Colorful Themes:** Multiple color palettes for a personalized browsing experience.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js |
+| Build Tool | Vite |
+| Programming | JavaScript (ES6+) |
+| Styling | CSS3 |
+| Routing | React Router (HashRouter) |
+| Contact Integration | Formspree |
+| Deployment | GitHub Pages |
+| Version Control | Git & GitHub |
+
+## 📂 Project Structure
+
+```text
+portfolio/
+│
+├── public/
+│   ├── Harshal_Mohadikar_CV.pdf
+│   └── og-image.jpg
+│
+├── src/
+│   ├── assets/
+│   │   └── Images/
+│   │
+│   ├── components/
+│   │   ├── Themes.js
+│   │   ├── AboutPage.jsx
+│   │   └── MySkillsPage.jsx
+│   │
+│   ├── config/
+│   │   └── particlesjs-config*.json
+│   │
+│   ├── data/
+│   │   ├── profile.js
+│   │   ├── WorkData.js
+│   │   └── ExperienceData.js
+│   │
+│   ├── subComponents/
+│   │   ├── Avatar.jsx
+│   │   └── Credibility.jsx
+│   │
+│   └── breakpoints.js
+│
+├── .env.development
+├── .env.production
+├── package.json
+└── README.md
 ```
 
-## Where to edit content
-- `src/data/profile.js`   – email, GitHub, LinkedIn, CV path
-- `src/data/WorkData.js`  – Work page cards
-- `src/data/ExperienceData.js` – Experience + education cards
-- `src/components/AboutPage.jsx`, `MySkillsPage.jsx` – about and skills text
-- `src/subComponents/Avatar.jsx` – the animated avatar
-- `public/Harshal_Mohadikar_CV.pdf` – the CV download
+## 💻 Getting Started
 
-Routes use HashRouter (`/#/about`), so refresh works on GitHub Pages.
+Follow these steps to run the project locally.
 
+### Prerequisites
 
-## v3 notes
-- `src/assets/Images/portrait.svg` is a vector portrait traced from the CV photo.
-  `src/subComponents/Avatar.jsx` adds the live eyes, blink, glasses glint, head turn and talking mouth on top.
-- Colour tokens live in `src/components/Themes.js` (`palette`): orange, violet, teal, yellow, pink.
-- Particle colours: `src/config/particlesjs-config*.json` (`particles.color.value`).
+- Node.js (LTS version recommended)
+- npm
+- Git
 
-## v3.1 additions
-- **Contact page** (`/#/contact`): sends messages through Formspree form `moedojpg`.
-  Submissions appear in the form's [Formspree dashboard](https://formspree.io/forms/moedojpg/submissions)
-  and are emailed to the address configured there. The form ID is set in `.env.development`
-  and `.env.production`; update those values if you replace the Formspree form, then rebuild.
-- **Work cards** (`src/data/WorkData.js`): add `demo`, `github`, `img` (screenshot) and `kind` per project.
-  Client projects have no link on purpose; add a `demo` URL later if you decide to share it.
-- **Home tech strip** and **"Currently learning" chips**: edit `tech` and `learning` in `src/data/profile.js`.
+### 1. Clone the Repository
 
-## v5: responsive + navigation
-- Layouts adapt for phones (320px+), tablets, laptops, wide screens and landscape phones.
-  Home uses a four-link menu on phones; Work becomes a vertical list on phones, tablets and short screens
-  (and a sideways scroller on large screens); the social icons become a compact bar on phones.
-- Every inner page has a **Back** button (goes to the previous page, or **Home** if the page was opened directly)
-  plus the round power button, which always goes Home. Pages open at the top, and unknown links return Home.
-- In-house tools (CRM, Pulse, Vault) show screenshots only, with no public links.
+```bash
+git clone https://github.com/Harshal-HM20/portfolio.git
+```
 
-## v6: hero, case studies, SEO, performance, accessibility
-- **Hero:** role, stack, location and a "View Work" button are visible on the home page without any click.
-- **Case studies:** each project has a page at `/#/work/<slug>`. Edit them in `src/data/WorkData.js`.
-  Empty sections are hidden, so add real numbers to `results` (users, time saved, records, speed-ups) when you have them.
-- **Highlights:** `src/subComponents/Credibility.jsx` (GitHub numbers load live). Add `certifications`, `achievements`
-  and an `availability` badge text in `src/data/profile.js`; each appears only when filled in.
-- **SEO:** set `VITE_SITE_URL` in `.env.production` to your real deployed address (used for canonical, Open Graph,
-  Twitter card and structured data). The preview image is `public/og-image.jpg`.
-- **Performance:** inner pages and the particle effect load on demand, particles are off on phones and with reduced motion,
-  the music file is smaller and only downloads when someone presses play.
-- **Layout:** breakpoints are documented in `src/breakpoints.js` (360 / 600 / 900 / 1400 wide; 560 and 380 tall).
+### 2. Navigate to the Project Directory
+
+```bash
+cd portfolio
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the following URL in your browser:
+
+```text
+http://localhost:5173
+```
+
+### 5. Build for Production
+
+```bash
+npm run build
+```
+
+The optimized production files will be generated inside the `dist/` directory.
+
+### 6. Deploy to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+This publishes the production build to the `gh-pages` branch, provided the deployment script and GitHub Pages settings are configured correctly.
+
+## ✏️ Customization Guide
+
+You can update portfolio information by editing the following files:
+
+| File | Purpose |
+|---|---|
+| `src/data/profile.js` | Personal details, email, GitHub, LinkedIn, CV, technologies, and learning interests |
+| `src/data/WorkData.js` | Project information, screenshots, descriptions, and case studies |
+| `src/data/ExperienceData.js` | Professional experience and education |
+| `src/components/AboutPage.jsx` | About Me content |
+| `src/components/MySkillsPage.jsx` | Technical skills and descriptions |
+| `src/subComponents/Avatar.jsx` | Animated avatar functionality |
+| `src/subComponents/Credibility.jsx` | GitHub statistics and professional highlights |
+| `src/components/Themes.js` | Theme colors and visual customization |
+| `src/breakpoints.js` | Responsive layout breakpoints |
+| `public/Harshal_Mohadikar_CV.pdf` | Downloadable resume |
+| `public/og-image.jpg` | Social sharing preview image |
+
+## 📱 Responsive Design
+
+The portfolio is designed to provide a consistent experience across different screen sizes.
+
+- Mobile phones (320px and above)
+- Tablets
+- Laptops and desktops
+- Wide-screen displays
+- Landscape mobile devices
+
+The layout automatically adjusts navigation, project cards, social links, and page content according to screen dimensions.
+
+## 📄 SEO & Performance
+
+The portfolio includes:
+
+- Canonical URL configuration.
+- Open Graph and Twitter Card metadata.
+- Structured data for search engines.
+- Lazy loading for inner pages.
+- Optimized images and assets.
+- Reduced-motion accessibility support.
+- Responsive performance optimizations.
+
+Configure the production website URL using `VITE_SITE_URL` in `.env.production`.
+
+## 📬 Contact
+
+I'm always interested in connecting with developers, exploring new technologies, and discovering opportunities to grow professionally.
+
+- **GitHub:** [Harshal-HM20](https://github.com/Harshal-HM20)
+- **LinkedIn:** Add your LinkedIn profile URL.
+- **Email:** Add your professional email address.
+
+## 🎯 Career Objective
+
+To continuously improve my software development skills, work on challenging projects, contribute to innovative solutions, and grow as a professional software developer.
+
+---
+
+⭐ **If you find my portfolio interesting, feel free to explore my projects and connect with me!**
+
+**Developed with ❤️ by Harshal Mohadikar**

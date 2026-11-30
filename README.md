@@ -29,16 +29,16 @@ Built using **React and Vite**, the portfolio features an interactive animated a
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|---|---|
-| Frontend | React.js |
-| Build Tool | Vite |
-| Programming | JavaScript (ES6+) |
-| Styling | CSS3 |
-| Routing | React Router (HashRouter) |
-| Contact Integration | Formspree |
-| Deployment | GitHub Pages |
-| Version Control | Git & GitHub |
+| Category            | Technologies              |
+| ------------------- | ------------------------- |
+| Frontend            | React.js                  |
+| Build Tool          | Vite                      |
+| Programming         | JavaScript (ES6+)         |
+| Styling             | CSS3                      |
+| Routing             | React Router (HashRouter) |
+| Contact Integration | Formspree                 |
+| Deployment          | GitHub Pages              |
+| Version Control     | Git & GitHub              |
 
 ## 📂 Project Structure
 
@@ -47,34 +47,71 @@ portfolio/
 │
 ├── public/
 │   ├── Harshal_Mohadikar_CV.pdf
-│   └── og-image.jpg
+│   ├── favicon.svg
+│   ├── og-image.jpg
+│   └── robots.txt
 │
 ├── src/
 │   ├── assets/
-│   │   └── Images/
-│   │
+│   │   ├── Images/
+│   │   │   ├── projects/
+│   │   │   │   ├── crm.jpg
+│   │   │   │   ├── legend.jpg
+│   │   │   │   ├── pulse.jpg
+│   │   │   │   ├── sticky.jpg
+│   │   │   │   └── vault.jpg
+│   │   │   ├── harshal.jpg
+│   │   │   ├── patrick-tomasso-Oaqk7qqNh_c-unsplash.jpg
+│   │   │   ├── portrait.svg
+│   │   │   ├── profile-img.png
+│   │   │   └── spaceman.png
+│   │   └── audio/
+│   │       └── u-said-it-v13-1167.mp3
 │   ├── components/
-│   │   ├── Themes.js
 │   │   ├── AboutPage.jsx
-│   │   └── MySkillsPage.jsx
-│   │
+│   │   ├── AllSvgs.jsx
+│   │   ├── CaseStudyPage.jsx
+│   │   ├── ContactPage.jsx
+│   │   ├── ExperienceComponent.jsx
+│   │   ├── ExperiencePage.jsx
+│   │   ├── Intro.jsx
+│   │   ├── Main.jsx
+│   │   ├── MySkillsPage.jsx
+│   │   ├── Themes.js
+│   │   └── WorkPage.jsx
 │   ├── config/
-│   │   └── particlesjs-config*.json
-│   │
+│   │   ├── particlesjs-config-light.json
+│   │   └── particlesjs-config.json
 │   ├── data/
-│   │   ├── profile.js
+│   │   ├── ExperienceData.js
 │   │   ├── WorkData.js
-│   │   └── ExperienceData.js
-│   │
+│   │   └── profile.js
 │   ├── subComponents/
+│   │   ├── Anchor.jsx
+│   │   ├── ArchDiagram.jsx
 │   │   ├── Avatar.jsx
-│   │   └── Credibility.jsx
-│   │
-│   └── breakpoints.js
+│   │   ├── BackButton.jsx
+│   │   ├── BigTitlte.jsx
+│   │   ├── Card.jsx
+│   │   ├── Credibility.jsx
+│   │   ├── LogoComponent.jsx
+│   │   ├── ParticleComponent.jsx
+│   │   ├── PowerButton.jsx
+│   │   ├── RouteEffects.jsx
+│   │   ├── SocialIcons.jsx
+│   │   ├── SoundBar.jsx
+│   │   └── avatar.css
+│   ├── App.jsx
+│   ├── breakpoints.js
+│   ├── globalStyles.jsx
+│   └── main.jsx
 │
 ├── .env.development
+├── .env.example
 ├── .env.production
+├── index.html
 ├── package.json
+├── vite.config.js
 └── README.md
 ```
 
@@ -138,19 +175,19 @@ This publishes the production build to the `gh-pages` branch, provided the deplo
 
 You can update portfolio information by editing the following files:
 
-| File | Purpose |
-|---|---|
-| `src/data/profile.js` | Personal details, email, GitHub, LinkedIn, CV, technologies, and learning interests |
-| `src/data/WorkData.js` | Project information, screenshots, descriptions, and case studies |
-| `src/data/ExperienceData.js` | Professional experience and education |
-| `src/components/AboutPage.jsx` | About Me content |
-| `src/components/MySkillsPage.jsx` | Technical skills and descriptions |
-| `src/subComponents/Avatar.jsx` | Animated avatar functionality |
-| `src/subComponents/Credibility.jsx` | GitHub statistics and professional highlights |
-| `src/components/Themes.js` | Theme colors and visual customization |
-| `src/breakpoints.js` | Responsive layout breakpoints |
-| `public/Harshal_Mohadikar_CV.pdf` | Downloadable resume |
-| `public/og-image.jpg` | Social sharing preview image |
+| File                                | Purpose                                                                             |
+| ----------------------------------- | ----------------------------------------------------------------------------------- |
+| `src/data/profile.js`               | Personal details, email, GitHub, LinkedIn, CV, technologies, and learning interests |
+| `src/data/WorkData.js`              | Project information, screenshots, descriptions, and case studies                    |
+| `src/data/ExperienceData.js`        | Professional experience and education                                               |
+| `src/components/AboutPage.jsx`      | About Me content                                                                    |
+| `src/components/MySkillsPage.jsx`   | Technical skills and descriptions                                                   |
+| `src/subComponents/Avatar.jsx`      | Animated avatar functionality                                                       |
+| `src/subComponents/Credibility.jsx` | GitHub statistics and professional highlights                                       |
+| `src/components/Themes.js`          | Theme colors and visual customization                                               |
+| `src/breakpoints.js`                | Responsive layout breakpoints                                                       |
+| `public/Harshal_Mohadikar_CV.pdf`   | Downloadable resume                                                                 |
+| `public/og-image.jpg`               | Social sharing preview image                                                        |
 
 ## 📱 Responsive Design
 
